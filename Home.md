@@ -8,7 +8,8 @@
 | Above normal | 130 - 139 | 85 - 89   | Monitor with doctor    | 
 | Normal       | 120 - 129 | 80 - 84   | Self monitoring        | 
 | Optimal      | < 120     | < 80      | Self monitoring        | 
-<center>**Table 1:** Reading categories</center>
+**Table 1:** Reading categories
+
 
 | Time     | Date       | Systole (mmHg) | Diastole (mmHg) | Pulse (BPM) | Action              | 
 |----------|------------|----------------|-----------------|-------------|---------------------| 
@@ -16,5 +17,5 @@
 | 10:20:00 | 21/05/2016 | 123            | 72              | 66          | Self monitoring     | 
 | 13:10:00 | 21/05/2016 | 121            | 31              | 98          | Self monitoring     | 
 | 23:13:00 | 21/05/2016 | 103            | 65              | 70          | Self monitoring     | 
-
+**Table 2:** Blood pressure record
 
