@@ -1,6 +1,7 @@
 # Blood pressure readings
 
 **Table 1:** Reading categories
+
 | Category     | Systole   | Diastole  | Action                 | 
 |--------------|-----------|-----------|------------------------| 
 | Grade 3      | >= 180    | >= 110    | Seek medical attention | 
@@ -11,6 +12,7 @@
 | Optimal      | < 120     | < 80      | Self monitoring        | 
 
 **Table 2:** Blood pressure record
+
 | Time     | Date       | Systole (mmHg) | Diastole (mmHg) | Pulse (BPM) | Action              | 
 |----------|------------|----------------|-----------------|-------------|---------------------| 
 | 09:15:00 | 20/05/2016 | 144            | 88              | 0           | Monitor with doctor | 
