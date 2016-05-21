@@ -8,7 +8,7 @@
 | Above normal | 130 - 139 | 85 - 89   | Monitor with doctor    | 
 | Normal       | 120 - 129 | 80 - 84   | Self monitoring        | 
 | Optimal      | < 120     | < 80      | Self monitoring        | 
-
+<center>**Table 1:** Reading categories</center>
 
 | Time     | Date       | Systole (mmHg) | Diastole (mmHg) | Pulse (BPM) | Action              | 
 |----------|------------|----------------|-----------------|-------------|---------------------| 
